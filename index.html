@@ -1,0 +1,329 @@
+<script>
+  atOptions = {
+    'key' : '81177f72e3c823aaac8f1a1a038bedb5',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/81177f72e3c823aaac8f1a1a038bedb5/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Ram Navami</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+body,html{
+height:100%;
+overflow:hidden;
+background:#000;
+}
+
+/* LANDING */
+#landing{
+position:fixed;
+width:100%;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(45deg,#ff00cc,#00ffff,#ffcc00,#ff0066);
+background-size:400% 400%;
+animation:bgMove 8s infinite alternate;
+z-index:10;
+}
+
+@keyframes bgMove{
+0%{background-position:0%}
+100%{background-position:100%}
+}
+
+.landing-text{
+font-size:26px;
+color:#fff;
+text-align:center;
+animation:zoom 2s infinite alternate;
+}
+
+@keyframes zoom{
+0%{transform:scale(1)}
+100%{transform:scale(1.1)}
+}
+
+.reveal-btn{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:#000;
+color:#0ff;
+font-size:18px;
+box-shadow:0 0 20px #0ff;
+cursor:pointer;
+}
+
+/* MAIN */
+#main{
+display:none;
+height:100vh;
+width:100%;
+background:linear-gradient(135deg,#0a001a,#001133);
+color:#fff;
+position:relative;
+overflow:hidden;
+}
+
+/* TITLE */
+.title{
+text-align:center;
+font-size:28px;
+margin-top:10px;
+background:linear-gradient(90deg,#ff00cc,#00ffff);
+-webkit-background-clip:text;
+color:transparent;
+animation:blink 1s infinite alternate;
+}
+
+@keyframes blink{
+from{opacity:0.6}
+to{opacity:1}
+}
+
+/* IMAGE */
+.rakhi{
+display:block;
+margin:10px auto;
+max-width:90%;
+border-radius:15px;
+box-shadow:0 0 30px rgba(0,255,255,0.4);
+animation:pulse 3s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.05)}
+100%{transform:scale(1)}
+}
+
+/* BIG GREETING */
+.greeting{
+text-align:center;
+font-size:28px;
+margin:10px;
+padding:15px;
+border-radius:15px;
+background:linear-gradient(90deg,#ff00cc,#00ffff,#ffcc00,#ff0066);
+background-size:300% 300%;
+-webkit-background-clip:text;
+color:transparent;
+text-shadow:
+0 0 10px #ff00cc,
+0 0 20px #00ffff,
+0 0 30px #ffcc00;
+animation:glowMove 3s linear infinite;
+}
+
+/* NAME YELLOW NEON */
+.name{
+color:#ffd700;
+text-shadow:
+0 0 5px #ffd700,
+0 0 10px #ffcc00,
+0 0 20px #ffea00,
+0 0 40px #ffff33;
+animation:yellowGlow 1.5s infinite alternate;
+}
+
+@keyframes yellowGlow{
+0%{text-shadow:0 0 5px #ffd700;}
+100%{text-shadow:0 0 20px #ffff00,0 0 40px #ffea00;}
+}
+
+@keyframes glowMove{
+0%{background-position:0%}
+100%{background-position:100%}
+}
+
+/* DATE */
+.date-box{
+text-align:center;
+margin:10px;
+padding:12px;
+background:rgba(0,255,255,0.1);
+border-radius:12px;
+font-size:18px;
+box-shadow:0 0 15px rgba(0,255,255,0.3);
+}
+
+/* INPUT */
+.input-box{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:10px;
+}
+
+input{
+width:80%;
+padding:10px;
+border-radius:10px;
+border:1px solid #0ff;
+background:#000;
+color:#fff;
+}
+
+/* BUTTONS */
+.btn{
+padding:10px 20px;
+border-radius:25px;
+border:none;
+cursor:pointer;
+}
+
+.whatsapp{
+background:#25D366;
+color:#fff;
+}
+
+.gift-button{
+display:inline-block;
+padding:10px 20px;
+background:#ff00cc;
+color:#fff;
+border-radius:25px;
+margin-top:10px;
+text-decoration:none;
+animation:btnGlow 2s infinite alternate;
+}
+
+@keyframes btnGlow{
+from{box-shadow:0 0 10px #ff00cc}
+to{box-shadow:0 0 25px #00ffff}
+}
+
+/* CONFETTI */
+.confetti{
+position:absolute;
+width:5px;
+height:10px;
+background:#fff;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px)}
+100%{transform:translateY(100vh)}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LANDING -->
+<div id="landing">
+<div class="landing-text">Special Ram Navami message waiting for you</div>
+<button class="reveal-btn" onclick="start()">Click to Reveal</button>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+
+<h1 class="title">✨ Happy Ram Navami ✨</h1>
+
+<img src="rakhi.gif" class="rakhi">
+
+<div class="greeting" id="greet"></div>
+
+<div class="input-box">
+<input type="text" id="name" placeholder="Enter your name">
+
+<button class="btn whatsapp" onclick="share()">Share on WhatsApp</button>
+
+<!-- 🔥🔥 PASTE YOUR AMAZON AFFILIATE LINK BELOW 🔥🔥 -->
+<a href="https://sub2unlock.me/kwiFLkC" target="_blank" class="gift-button">
+🎁 Special Rakhi Gifts 🎁 👇
+</a>
+
+</div>
+
+<audio id="music" src="rakhi.mp3" loop></audio>
+
+</div>
+
+<script>
+
+function start(){
+document.getElementById("landing").style.display="none";
+document.getElementById("main").style.display="block";
+document.getElementById("music").play();
+generateConfetti();
+}
+
+function generateConfetti(){
+setInterval(()=>{
+let c=document.createElement("div");
+c.className="confetti";
+c.style.left=Math.random()*100+"%";
+c.style.background=`hsl(${Math.random()*360},100%,50%)`;
+c.style.animationDuration=(Math.random()*3+2)+"s";
+document.body.appendChild(c);
+setTimeout(()=>c.remove(),5000);
+},120);
+}
+
+function getParams(){
+let p=new URLSearchParams(window.location.search);
+return {
+name:p.get("name") || "Someone",
+msg:p.get("msg") || "aapko Ram Navami ki bahut bahut badhai"
+}
+}
+
+let data=getParams();
+
+document.getElementById("greet").innerHTML=
+`<span class="name">${data.name}</span> ki taraf se:<br>${data.msg}`;
+
+document.getElementById("name").value=data.name;
+
+function share(){
+let name=document.getElementById("name").value || data.name;
+let msg=data.msg;
+
+let url=location.origin+location.pathname+
+`?name=${encodeURIComponent(name)}&msg=${encodeURIComponent(msg)}`;
+
+let text=`${name} ki taraf se: ${msg} ${url}`;
+window.open(`https://wa.me/?text=${encodeURIComponent(text)}`);
+}
+
+</script>
+
+</body>
+</html>
+<script>
+  atOptions = {
+    'key' : '81177f72e3c823aaac8f1a1a038bedb5',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/81177f72e3c823aaac8f1a1a038bedb5/invoke.js"></script>
+<script>
+  atOptions = {
+    'key' : '81177f72e3c823aaac8f1a1a038bedb5',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/81177f72e3c823aaac8f1a1a038bedb5/invoke.js"></script>
